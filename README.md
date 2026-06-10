@@ -8,3 +8,10 @@ A simple project to learn Git and GitHub.
 - Commits are snapshots you can return to
 - GitHub hosts your repos in the cloud
 - The `gh` CLI lets agents interact with GitHub
+- Staging lets you be selective about what goes into each commit
+
+## Tools I used
+
+- OpenCode (AI coding agent)
+- Git (version control)
+- GitHub CLI (`gh`)
