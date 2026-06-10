@@ -1,5 +1,7 @@
 # My First Repo
 
+> "The best time to start using Git was yesterday. The second best time is now."
+
 A simple project to learn Git and GitHub.
 
 ## What I learned today
